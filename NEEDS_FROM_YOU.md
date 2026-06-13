@@ -4,11 +4,11 @@ I can handle GitHub-side work (repos, PRs, profile README) with `gh`. I **cannot
 
 ## Already handled (or in progress)
 
-| Item | Who |
-|------|-----|
-| Launch repo + drafts | Agent |
-| awesome-mcp-servers PR | Agent (via your GitHub token) |
-| Profile README repo | Agent (creates `benjimkh/benjimkh`) |
+| Item | Who | Link |
+|------|-----|------|
+| Launch repo + drafts | Agent | this repo |
+| Profile README | Agent | https://github.com/benjimkh/benjimkh |
+| awesome-mcp-servers branch | Agent | [Open PR](https://github.com/punkpeye/awesome-mcp-servers/compare/main...benjimkh:add-github-mcp-lite) (token could not submit upstream PR) |
 
 ## You must click Publish (≈15 min total)
 

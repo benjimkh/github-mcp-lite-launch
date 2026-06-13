@@ -6,8 +6,8 @@ Target: **16 stars** on [github-mcp-lite](https://github.com/benjimkh/github-mcp
 
 - [x] Launch repo created (`github-mcp-lite-launch`)
 - [x] Post drafts in `posts/`
-- [ ] Profile README live at [github.com/benjimkh](https://github.com/benjimkh)
-- [ ] awesome-mcp-servers PR opened
+- [x] Profile README live at [github.com/benjimkh](https://github.com/benjimkh) ([benjimkh/benjimkh](https://github.com/benjimkh/benjimkh))
+- [ ] awesome-mcp-servers PR merged — **branch pushed; open PR manually:** https://github.com/punkpeye/awesome-mcp-servers/compare/main...benjimkh:add-github-mcp-lite
 
 ## Phase 1 — 48h window (you publish)
 

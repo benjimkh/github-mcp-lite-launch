@@ -28,8 +28,8 @@ See [CHECKLIST.md](CHECKLIST.md) for live task state.
 ## Done by automation (via GitHub CLI)
 
 - [x] Separate launch repo
-- [ ] Profile README repo (`benjimkh/benjimkh`) — see checklist
-- [ ] PR to [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — see checklist
+- [x] Profile README repo ([benjimkh/benjimkh](https://github.com/benjimkh/benjimkh))
+- [ ] awesome-mcp-servers PR — [click to open](https://github.com/punkpeye/awesome-mcp-servers/compare/main...benjimkh:add-github-mcp-lite)
 
 ## Quick commands
 
